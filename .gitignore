@@ -1,0 +1,22 @@
+# виртуальное окружение
+.venv/
+
+# байткод и кеш
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.vscode/
+.idea/
+
+# логи и временные файлы
+*.log
+*.csv
+
+# секреты и токены
+.env
+token.*
+*.pickle
+credentials.json
